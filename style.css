@@ -1094,6 +1094,10 @@ html {
   scroll-behavior: smooth;
 }
 
+body {
+  overflow-x: hidden;
+}
+
 @media (max-width: 900px) {
   .navbar-wa {
     display: none;
